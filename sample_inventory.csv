@@ -1,0 +1,13 @@
+agent_severity,create_time,cve_score,cves,devices_needed,display_name,epss_score,group_ignored,is_managed,kev_cves,name,os_family_name,os_name,os_version,os_version_id,package_id,package_version,package_version_id,patch_installed,requires_reboot,severity
+0,2026-04-01 00:00:00,0,{},10,Microsoft 365 Apps for enterprise - en-us,,false,true,,microsoft_365_apps_for_enterprise_en-us_(64),Windows,11 Pro,10.0.26200,000000,100000001,16.0.99999.99999,200000001,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},5,Google Chrome,,false,true,,Google_Chrome_64,Windows,11 Pro,10.0.26200,000000,100000002,149.0.0.0,200000002,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},5,Mozilla Firefox,,false,true,,Mozilla_Firefox_64,Windows,11 Pro,10.0.26200,000000,100000003,140.0.0,200000003,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},3,Microsoft Edge,,false,true,,Microsoft_Edge_64,Windows,11 Pro,10.0.26200,000000,100000004,140.0.0.0,200000004,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},2,Adobe Acrobat Reader DC,,false,true,,Adobe_Acrobat_Reader_DC_64,Windows,11 Pro,10.0.26200,000000,100000005,25.001.20000,200000005,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},2,Microsoft Teams Machine-Wide Installer,,false,true,,Microsoft_Teams_Machine-Wide_Installer_64,Windows,11 Pro,10.0.26200,000000,100000006,1.7.00.10000,200000006,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},1,OneDrive,,false,true,,OneDrive_64,Windows,11 Pro,10.0.26200,000000,100000007,25.060.0000.0001,200000007,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},1,Zoom Workplace,,false,true,,Zoom_Workplace_64,Windows,11 Pro,10.0.26200,000000,100000008,6.5.0.99999,200000008,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},2,Microsoft Visual Studio Code,,false,true,,Microsoft_Visual_Studio_Code_64,Windows,11 Pro,10.0.26200,000000,100000009,1.95.0,200000009,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},1,7-Zip,,false,true,,7-Zip_64,Windows,11 Pro,10.0.26200,000000,100000010,24.09,200000010,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},1,Notepad++,,false,true,,Notepad++_64,Windows,11 Pro,10.0.26200,000000,100000011,8.7.5,200000011,0,false,no_known_cves
+0,2026-04-01 00:00:00,0,{},1,Oracle Java 8 Update,,false,true,,Oracle_Java_8_Update_64,Windows,11 Pro,10.0.26200,000000,100000012,8.0.4310.7,200000012,0,false,no_known_cves

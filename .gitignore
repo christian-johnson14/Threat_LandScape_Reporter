@@ -1,0 +1,51 @@
+# Secrets and per-environment config -- NEVER commit
+.env
+.env.*
+!.env.example
+
+# Real, organization-specific sources file -- keep the *.example.yaml template instead
+sources.yaml
+
+# User-provided inventory exports (any size, any vendor)
+console_*.csv
+*_inventory.csv
+!sample_inventory.csv
+*_inventory.xlsx
+*Computers*.xlsx
+*Endpoints*.xlsx
+*Assets*.xlsx
+inventory/
+inventories/
+
+# Generated outputs
+latest_patch_report.csv
+latest_patch_report.xlsx
+patch_report_dashboard.html
+patch_report_executive_summary.pdf
+*.csv.bak
+
+# Python tooling
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.eggs/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

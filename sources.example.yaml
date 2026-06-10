@@ -1,0 +1,114 @@
+# Copy this file to `sources.yaml` and edit it for your environment.
+# The real sources.yaml is git-ignored so you can keep internal paths private.
+
+sources:
+  - app: "Google Chrome"
+    vendor: "Google"
+    url: "https://chromereleases.googleblog.com/"
+    type: "html"
+  - app: "Mozilla Firefox"
+    vendor: "Mozilla"
+    url: "https://www.mozilla.org/en-US/security/known-vulnerabilities/firefox/"
+    type: "html"
+  - app: "Microsoft Edge"
+    vendor: "Microsoft"
+    url: "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-stable-channel"
+    type: "html"
+  - app: "Microsoft Security Response Center"
+    vendor: "Microsoft"
+    url: "https://msrc.microsoft.com/update-guide/vulnerability"
+    type: "html"
+  - app: "Adobe Security Bulletins"
+    vendor: "Adobe"
+    url: "https://helpx.adobe.com/security.html"
+    type: "html"
+  - app: "Apple Security Releases"
+    vendor: "Apple"
+    url: "https://support.apple.com/en-us/100100"
+    type: "html"
+  - app: "Oracle Critical Patch Updates"
+    vendor: "Oracle"
+    url: "https://www.oracle.com/security-alerts/"
+    type: "html"
+  - app: "Cisco Security Advisories"
+    vendor: "Cisco"
+    url: "https://sec.cloudapps.cisco.com/security/center/publicationListing.x"
+    type: "html"
+  - app: "VMware Security Advisories"
+    vendor: "VMware"
+    url: "https://www.vmware.com/security/advisories.html"
+    type: "html"
+  - app: "Ivanti Security Advisories"
+    vendor: "Ivanti"
+    url: "https://www.ivanti.com/blog/topics/security-advisories"
+    type: "html"
+  - app: "Fortinet PSIRT Advisories"
+    vendor: "Fortinet"
+    url: "https://www.fortiguard.com/psirt"
+    type: "html"
+  - app: "Palo Alto Networks Security Advisories"
+    vendor: "Palo Alto Networks"
+    url: "https://security.paloaltonetworks.com/"
+    type: "html"
+  - app: "Citrix Security Bulletins"
+    vendor: "Citrix"
+    url: "https://support.citrix.com/support-home/kbsearch?searchQuery=security+bulletin"
+    type: "html"
+  - app: "Atlassian Security Advisories"
+    vendor: "Atlassian"
+    url: "https://confluence.atlassian.com/security/public-security-advisories-1236937381.html"
+    type: "html"
+  - app: "Red Hat Security Data"
+    vendor: "Red Hat"
+    url: "https://access.redhat.com/security/security-updates/#/security-advisories"
+    type: "html"
+  - app: "Ubuntu Security Notices"
+    vendor: "Canonical"
+    url: "https://ubuntu.com/security/notices"
+    type: "html"
+  - app: "Zoom Security Bulletins"
+    vendor: "Zoom"
+    url: "https://explore.zoom.us/en/trust/security/security-bulletin/"
+    type: "html"
+  - app: "OpenSSL Vulnerabilities"
+    vendor: "OpenSSL"
+    url: "https://www.openssl.org/news/vulnerabilities.html"
+    type: "html"
+
+# Point these at your own inventory exports.
+# - CSV format: any CSV with a column matching `app_column` (default: display_name)
+#   and optional `package_version`, `package_id`, `cves`, `severity` columns.
+# - XLSX format: any sheet where the first two columns are app name / package version
+#   (order auto-detected). Other columns are ignored.
+inventory_files:
+  - name: "Sample inventory (replace with your own export)"
+    path: "sample_inventory.csv"
+    type: "csv"
+    app_column: "display_name"
+
+# Map inventory app/display names to vendor advisory URLs (first matching rule wins per row).
+# Use suggest_inventory_mapping.py to auto-generate keyword candidates from your inventory.
+inventory_source_mapping:
+  rules:
+    - vendor: "Microsoft"
+      source_url: "https://msrc.microsoft.com/update-guide/vulnerability"
+      match_keywords: ["microsoft", "windows", ".net", "kb", "office", "outlook", "teams", "onedrive", "defender"]
+    - vendor: "Google"
+      source_url: "https://chromereleases.googleblog.com/"
+      match_keywords: ["google", "chrome", "chromium"]
+    - vendor: "Mozilla"
+      source_url: "https://www.mozilla.org/en-US/security/known-vulnerabilities/firefox/"
+      match_keywords: ["mozilla", "firefox"]
+    - vendor: "Adobe"
+      source_url: "https://helpx.adobe.com/security.html"
+      match_keywords: ["adobe", "acrobat", "reader", "photoshop", "illustrator"]
+    - vendor: "Apple"
+      source_url: "https://support.apple.com/en-us/100100"
+      match_keywords: ["apple", "safari"]
+    - vendor: "Oracle"
+      source_url: "https://www.oracle.com/security-alerts/"
+      match_keywords: ["java", "jre", "jdk", "virtualbox"]
+    - vendor: "Zoom"
+      source_url: "https://explore.zoom.us/en/trust/security/security-bulletin/"
+      match_keywords: ["zoom"]
+  default_source_url: "https://www.cisa.gov/sites/default/files/csv/known_exploited_vulnerabilities.csv"

@@ -1,0 +1,6 @@
+PyYAML
+requests
+beautifulsoup4
+python-dateutil
+openpyxl
+reportlab
